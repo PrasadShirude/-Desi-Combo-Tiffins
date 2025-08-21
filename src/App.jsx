@@ -76,7 +76,7 @@ const WEEKLY_MENU = {
   },
 }
 
-const PHONE_NUMBER = "919359217438"
+const PHONE_NUMBER = "+91 9359217437"
 
 const weekOrder = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
 
@@ -277,7 +277,7 @@ export default function App() {
         )}
         <footer className="mt-10 pb-10 text-center text-xs text-neutral-500">
           <p>© {new Date().getFullYear()} Desi Combo Tiffins • Pune</p>
-          <p>Orders will WhatsApp {PHONE_NUMBER}. Change it in src/App.jsx.</p>
+          <p>Orders will WhatsApp {PHONE_NUMBER}</p>
         </footer>
       </main>
     </div>
